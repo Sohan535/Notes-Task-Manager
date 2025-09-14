@@ -1,0 +1,39 @@
+body {
+background: #f7fbff;
+font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+
+.sticky-card {
+position: sticky;
+top: 1rem;
+}
+
+
+.card-title.text-truncate {
+max-width: 100%;
+white-space: nowrap;
+overflow: hidden;
+text-overflow: ellipsis;
+}
+
+
+.card {
+border: none;
+border-radius: 12px;
+}
+
+
+.btn-outline-primary {
+border-radius: 999px;
+}
+
+
+textarea.form-control {
+resize: vertical;
+}
+
+
+@media (max-width: 767px) {
+.sticky-card { position: static; }
+}
